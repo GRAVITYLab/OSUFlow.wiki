@@ -1,4 +1,4 @@
-The git version of OSUFlow is created by using <code>git svn</code>:
+The git version of OSUFlow was created by using <code>git svn</code>:
 
 <code>
 git svn clone https://svn.mcs.anl.gov/repos/osuflow . -T trunk -b branches -t tags
