@@ -21,4 +21,4 @@ Documentation:
 
 7. The pull request is then merged (usually into the master branch) and the topic branch is deleted from the upstream (target) repo.
 
-See more detail in [http://code.tutsplus.com/tutorials/how-to-collaborate-on-github--net-34267](How to Collaborate On GitHub)
+See more detail in [How to Collaborate On GitHub](http://code.tutsplus.com/tutorials/how-to-collaborate-on-github--net-34267)
