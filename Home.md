@@ -5,7 +5,7 @@ Please fork from the master version.
 Documentation:
 [https://sites.google.com/site/gravityvisdb/osuflow](https://sites.google.com/site/gravityvisdb/osuflow)
 
-How to contribute on Github:
+### How to contribute on Github:
 
 1. Fork the target repo to your own account.
 
